@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks - Todo App</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-card">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="logo-box" aria-hidden="true">✓</div>
+        <div>
+          <h1>My Daily Tasks</h1>
+          <p class="subtitle">Stay organized and get things done.</p>
+        </div>
+      </div>
+      <div class="stats">
+        <span class="stat-pill">5 tasks</span>
+        <span class="stat-sub">1 completed</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Add Task Form -->
+      <section class="form-section" aria-label="Add a new task">
+        <form class="task-form" action="#">
+          <input
+            type="text"
+            class="input-title"
+            placeholder="Enter a new task..."
+            aria-label="Task title"
+          />
+          <input
+            type="date"
+            class="input-date"
+            value="2026-12-31"
+            aria-label="Due date"
+          />
+          <select class="input-priority" aria-label="Priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+          <button type="submit" class="btn-add">+ Add Task</button>
+        </form>
+      </section>
+
+      <!-- Filters -->
+      <section class="filter-section" aria-label="Filter tasks">
+        <div class="filter-buttons">
+          <button type="button" class="filter-btn active">All</button>
+          <button type="button" class="filter-btn">Active</button>
+          <button type="button" class="filter-btn">Completed</button>
+        </div>
+        <span class="showing-text">Showing: All tasks</span>
+      </section>
+
+      <!-- Task List -->
+      <section class="list-section" aria-label="Task list">
+        <ul class="task-list">
+          <li class="task-item">
+            <div class="task-left">
+              <input type="checkbox" id="task1" />
+              <div class="task-info">
+                <label for="task1" class="task-title">Finish project report</label>
+                <span class="task-date">Due: Jan 02, 2027</span>
+              </div>
+            </div>
+            <div class="task-right">
+              <span class="badge priority-low">Low</span>
+              <button type="button" class="btn-action btn-edit">Edit</button>
+              <button type="button" class="btn-action btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <div class="task-left">
+              <input type="checkbox" id="task2" />
+              <div class="task-info">
+                <label for="task2" class="task-title">Buy groceries for the week</label>
+                <span class="task-date">Due: Jan 03, 2027</span>
+              </div>
+            </div>
+            <div class="task-right">
+              <span class="badge priority-medium">Medium</span>
+              <button type="button" class="btn-action btn-edit">Edit</button>
+              <button type="button" class="btn-action btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <div class="task-left">
+              <input type="checkbox" id="task3" />
+              <div class="task-info">
+                <label for="task3" class="task-title">Schedule dentist appointment</label>
+                <span class="task-date">Due: Jan 04, 2027</span>
+              </div>
+            </div>
+            <div class="task-right">
+              <span class="badge priority-high">High</span>
+              <button type="button" class="btn-action btn-edit">Edit</button>
+              <button type="button" class="btn-action btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item completed">
+            <div class="task-left">
+              <input type="checkbox" id="task4" checked />
+              <div class="task-info">
+                <label for="task4" class="task-title">Read 30 pages of a book</label>
+                <span class="task-date">Due: Dec 30, 2026</span>
+              </div>
+            </div>
+            <div class="task-right">
+              <span class="badge priority-low">Low</span>
+              <button type="button" class="btn-action btn-edit">Edit</button>
+              <button type="button" class="btn-action btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <div class="task-left">
+              <input type="checkbox" id="task5" />
+              <div class="task-info">
+                <label for="task5" class="task-title">Prepare presentation for Friday</label>
+                <span class="task-date">Due: Jan 05, 2027</span>
+              </div>
+            </div>
+            <div class="task-right">
+              <span class="badge priority-high">High</span>
+              <button type="button" class="btn-action btn-edit">Edit</button>
+              <button type="button" class="btn-action btn-delete">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <span>5 tasks total • 4 active • 1 completed</span>
+      <span>Built with HTML &amp; CSS</span>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
