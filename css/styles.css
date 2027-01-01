@@ -282,7 +282,7 @@ body {
 }
 
 /* Responsive Design (Mobile) */
-@media (max-width: 640px) {
+@media (max-width: 600px) {
   .app-card {
     padding: 20px 16px;
   }
@@ -323,6 +323,7 @@ body {
   .app-footer {
     flex-direction: column;
     gap: 6px;
+
   }
 }
 
